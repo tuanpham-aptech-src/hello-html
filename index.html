@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Pham Anh Tuan Portfolio - Fullstack &amp; Instructor</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="icon" type="image/png" href="./assets/images/unnamed.jpg" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#137fec",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101922",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body
+  class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-300">
+  <header
+    class="sticky top-0 z-50 w-full border-b border-solid border-slate-200 dark:border-slate-800 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="size-8 bg-primary rounded flex items-center justify-center text-white">
+          <!-- <span class="material-symbols-outlined text-xl">terminal</span> -->
+          <img src="./assets/images/portfolio-avt.jpg" class="rounded" alt="">
+        </div>
+        <h2 class="text-lg font-bold tracking-tight">Pham Anh Tuan</h2>
+      </a>
+      <nav class="hidden md:flex items-center gap-10">
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="#hero">Hero</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="#skills">Skills</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="#teaching">Teaching</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="#projects">Projects</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="#testimonials">Reviews</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a class="hidden sm:flex min-w-[100px] cursor-pointer items-center justify-center rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold tracking-wide hover:bg-primary/90 transition-all"
+          href="mailto:contact@tuan.dev">
+          Hire Me
+        </a>
+      </div>
+    </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-6">
+    <section class="py-16 md:py-28" id="hero">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="relative order-2 md:order-1">
+          <div
+            class="relative w-full aspect-square max-w-md mx-auto md:mx-0 overflow-hidden rounded-2xl shadow-2xl border-4 border-slate-200 dark:border-slate-800">
+            <div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+            <img alt="Pham Anh Tuan professional portrait" class="w-full h-full object-cover"
+              src="./assets/images/portfolio-avt.jpg" />
+          </div>
+          <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-primary/10 blur-3xl rounded-full -z-10"></div>
+        </div>
+        <div class="flex flex-col gap-8 order-1 md:order-2">
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <span class="text-primary font-bold tracking-widest text-xs uppercase text-nowrap">Available for
+                work</span>
+              <span
+                class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-medium bg-primary/10 text-primary border border-primary/20 text-nowrap">
+                <span class="material-symbols-outlined text-[14px]">school</span> Tech Mentor &amp; Instructor
+              </span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black leading-tight tracking-tight">
+              Pham Anh Tuan — Fullstack Developer &amp; Technical Instructor.
+            </h1>
+            <p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed max-w-xl">
+              I specialize in building robust web applications using <strong>React, Node, and Python</strong> while
+              empowering the next generation of developers through expert mentorship.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            <button
+              class="flex items-center gap-2 px-8 h-14 bg-primary text-white rounded-lg font-bold hover:translate-y-[-2px] hover:shadow-lg transition-all">
+              <span class="material-symbols-outlined">download</span>
+              Download CV
+            </button>
+            <button
+              class="flex items-center gap-2 px-8 h-14 bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white rounded-lg font-bold hover:bg-slate-300 dark:hover:bg-slate-700 transition-all">
+              View Github
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-20 border-t border-slate-200 dark:border-slate-800" id="skills">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div class="flex flex-col gap-2">
+          <h2 class="text-3xl font-extrabold tracking-tight">Technical Expertise</h2>
+          <div class="w-16 h-1 bg-primary rounded-full"></div>
+        </div>
+        <p class="text-slate-500 dark:text-slate-400 text-sm max-w-md md:text-right">
+          A comprehensive stack focused on <span class="text-primary font-semibold">scalability, performance</span>, and
+          modern developer experience.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div
+          class="flex flex-col gap-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-8">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-3xl">desktop_windows</span>
+            <h3 class="text-xl font-bold">Frontend Development</h3>
+          </div>
+          <div class="grid grid-cols-2 gap-x-6 gap-y-4">
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">JS (ES6+)</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[98%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">ReactJS</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[95%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">NextJS</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[92%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">VueJS</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[88%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">NuxtJS</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[85%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">Git</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[90%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-col gap-6 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 p-8">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary text-3xl">dns</span>
+            <h3 class="text-xl font-bold">Backend &amp; DevOps</h3>
+          </div>
+          <div class="grid grid-cols-2 gap-x-6 gap-y-4">
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">Python</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[90%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">NodeJS</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[92%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">MongoDB / NoSQL</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[88%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">SQL</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[94%]"></div>
+              </div>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="text-sm font-medium text-slate-500">Docker</span>
+              <div class="w-full bg-slate-100 dark:bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                <div class="bg-primary h-full rounded-full w-[85%]"></div>
+              </div>
+            </div>
+          </div>
+          <p class="text-slate-500 dark:text-slate-400 text-sm italic">Focusing on high-availability and containerized
+            deployment workflows.</p>
+        </div>
+      </div>
+    </section>
+    <section class="py-20 border-t border-slate-200 dark:border-slate-800" id="teaching">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <h2 class="text-3xl font-extrabold tracking-tight">Teaching &amp; Mentoring</h2>
+            <div class="w-16 h-1 bg-primary rounded-full"></div>
+          </div>
+          <p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
+            I believe that sharing knowledge is as important as building code. I help individuals and teams master the
+            modern tech stack through structured learning and hands-on guidance.
+          </p>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-start gap-4">
+              <div class="size-10 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-xl">menu_book</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 dark:text-white">Curriculum Design</h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Customized learning paths for Fullstack
+                  development (FE, BE, &amp; Python).</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="size-10 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center text text-primary">
+                <span class="material-symbols-outlined text-xl">groups</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 dark:text-white">Team Workshops</h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">On-site and remote training sessions for
+                  engineering teams.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="size-10 shrink-0 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-xl">person_pin</span>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 dark:text-white">1-on-1 Mentorship</h4>
+                <p class="text-sm text-slate-500 dark:text-slate-400">Personalized career guidance and technical code
+                  reviews.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-7">
+          <div
+            class="bg-gradient-to-br from-primary to-blue-700 rounded-2xl p-8 md:p-12 text-white relative overflow-hidden shadow-xl">
+            <div class="relative z-10 flex flex-col gap-6">
+              <h3 class="text-2xl font-bold">Expert Instructor in:</h3>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-lg text-sm font-semibold border border-white/10">Fullstack
+                  JS</span>
+                <span
+                  class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-lg text-sm font-semibold border border-white/10">React
+                  &amp; Next.js</span>
+                <span
+                  class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-lg text-sm font-semibold border border-white/10">Python
+                  Backend</span>
+                <span
+                  class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-lg text-sm font-semibold border border-white/10">Database
+                  Architecture</span>
+                <span
+                  class="px-4 py-2 bg-white/20 backdrop-blur-md rounded-lg text-sm font-semibold border border-white/10">DevOps
+                  &amp; Git</span>
+              </div>
+              <div class="mt-4 p-6 bg-black/20 rounded-xl border border-white/10 backdrop-blur-sm">
+                <p class="italic text-lg text-blue-100 font-medium">"Tuan's ability to break down complex architectural
+                  concepts into digestible lessons is unparalleled. He doesn't just teach code; he teaches how to think
+                  like an engineer."</p>
+                <div class="mt-4 flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-slate-300"></div>
+                  <div>
+                    <p class="text-sm font-bold">Senior Lead Engineer</p>
+                    <p class="text-xs text-blue-200">Corporate Training Client</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span
+              class="material-symbols-outlined absolute -bottom-10 -right-10 text-[200px] opacity-10 rotate-12">school</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-20 border-t border-slate-200 dark:border-slate-800" id="projects">
+      <div class="flex flex-col gap-2 mb-10">
+        <h2 class="text-3xl font-extrabold tracking-tight">Featured Projects</h2>
+        <div class="w-16 h-1 bg-primary rounded-full"></div>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div
+          class="group flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-primary/50 transition-all">
+          <div class="relative aspect-video overflow-hidden">
+            <img alt="E-commerce Analytics Project"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp-6cwLJyabHWVb5_gD7XGzrCNGGjdVYvivSSjsCs5KJenH-gSt7cCFAHgKyWPiLi3cVOcmcxJU2JZJgLm3BMNY3dwd2tlelJ1-zmViu384ixcrXamMzUHPSm-JmK6obgBnCHFuxQn_xAiC55pY95GoOHD54lEHA1FjXdgkC6FdV802t1mCjxUknTp8nsHJRcVNAGAEust_v6rlq61ELCyQDR4jy_dj5DXnfHnbGcM_076wfxujxxYyCKhCU_dyKnInV2eM270O4vv" />
+            <div class="absolute top-4 right-4 flex gap-2">
+              <span
+                class="px-3 py-1 bg-background-dark/80 backdrop-blur-md text-white text-[10px] font-bold uppercase rounded-full tracking-wider">Next.js</span>
+              <span
+                class="px-3 py-1 bg-background-dark/80 backdrop-blur-md text-white text-[10px] font-bold uppercase rounded-full tracking-wider">SQL</span>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col gap-4">
+            <h3 class="text-xl font-bold group-hover:text-primary transition-colors">Omni-Channel Analytics Dash</h3>
+            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+              A real-time data visualization platform for high-volume retailers. Includes predictive sales modeling and
+              inventory management.
+            </p>
+            <div class="flex gap-4 mt-2">
+              <button
+                class="flex-1 h-10 flex items-center justify-center gap-2 bg-primary text-white text-sm font-bold rounded-lg hover:bg-primary/90 transition-colors">
+                <span class="material-symbols-outlined text-sm">visibility</span> Demo
+              </button>
+              <button
+                class="flex-1 h-10 flex items-center justify-center gap-2 bg-slate-100 dark:bg-slate-800 text-sm font-bold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                <span class="material-symbols-outlined text-sm">code</span> Code
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="group flex flex-col rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 hover:border-primary/50 transition-all">
+          <div class="relative aspect-video overflow-hidden">
+            <img alt="Collaborative IDE Project"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVelHoncVGisPh1tfZXaZwJWMwPwXN7j7BLBxEf_aZSRA2zNzJDTqfdFTTadqxx5s4KAqt2oJEDowKrsy2muJXrWvyzmTWPfb6Yock6H32XQhXUsDpVp6zzuJMZxC3wEUKpymTAFnZcp5Drr2SwABBRZojyhjL3K35tealN1-BwQga7PwWTEYxpXY7Km81ChRX4pX43uOGwX50zKsXI-GJN7aajnb5Re2mtrcsr5s_4-enPGCRWgsz_7rKV1fl07UZKuosOmKdPTHP" />
+            <div class="absolute top-4 right-4 flex gap-2">
+              <span
+                class="px-3 py-1 bg-background-dark/80 backdrop-blur-md text-white text-[10px] font-bold uppercase rounded-full tracking-wider">MongoDB</span>
+              <span
+                class="px-3 py-1 bg-background-dark/80 backdrop-blur-md text-white text-[10px] font-bold uppercase rounded-full tracking-wider">React</span>
+            </div>
+          </div>
+          <div class="p-6 flex flex-col gap-4">
+            <h3 class="text-xl font-bold group-hover:text-primary transition-colors">SyncCode Realtime IDE</h3>
+            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">
+              Collaborative code editor supporting syntax highlighting for 50+ languages with instant peer-to-peer
+              syncing.
+            </p>
+            <div class="flex gap-4 mt-2">
+              <button
+                class="flex-1 h-10 flex items-center justify-center gap-2 bg-primary text-white text-sm font-bold rounded-lg hover:bg-primary/90 transition-colors">
+                <span class="material-symbols-outlined text-sm">visibility</span> Demo
+              </button>
+              <button
+                class="flex-1 h-10 flex items-center justify-center gap-2 bg-slate-100 dark:bg-slate-800 text-sm font-bold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                <span class="material-symbols-outlined text-sm">code</span> Code
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-20 border-t border-slate-200 dark:border-slate-800" id="testimonials">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div class="flex flex-col gap-2">
+          <h2 class="text-3xl font-extrabold tracking-tight">Client Reviews</h2>
+          <div class="w-16 h-1 bg-primary rounded-full"></div>
+        </div>
+        <p class="text-slate-500 dark:text-slate-400 text-sm max-w-md md:text-right">
+          Feedback from partners and students I've worked with throughout my career.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div
+          class="flex flex-col p-8 rounded-2xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex gap-1 mb-6">
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+          </div>
+          <p class="text-slate-600 dark:text-slate-300 italic mb-8 flex-grow leading-relaxed">
+            "Pham is an exceptional developer who delivered our project ahead of schedule. His expertise in React and
+            system architecture helped us scale our platform from zero to 10k users in months."
+          </p>
+          <div class="flex items-center gap-4 border-t border-slate-100 dark:border-slate-800 pt-6">
+            <div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">JD
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-sm">John D.</h4>
+              <p class="text-xs text-slate-500">Project Manager, TechScale</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-col p-8 rounded-2xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex gap-1 mb-6">
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+          </div>
+          <p class="text-slate-600 dark:text-slate-300 italic mb-8 flex-grow leading-relaxed">
+            "As a student in his Web Dev bootcamp, I found Tuan's teaching style incredibly clear. He has a way of
+            explaining complex backend concepts that just makes sense."
+          </p>
+          <div class="flex items-center gap-4 border-t border-slate-100 dark:border-slate-800 pt-6">
+            <div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">AL
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-sm">Alex Linh</h4>
+              <p class="text-xs text-slate-500">Fullstack Student</p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="flex flex-col p-8 rounded-2xl bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex gap-1 mb-6">
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+            <span class="material-symbols-outlined text-yellow-400 fill-1">star</span>
+          </div>
+          <p class="text-slate-600 dark:text-slate-300 italic mb-8 flex-grow leading-relaxed">
+            "Exceptional eye for detail and clean code. Tuan helped us migrate our legacy Python system to a modern
+            microservices architecture without a minute of downtime."
+          </p>
+          <div class="flex items-center gap-4 border-t border-slate-100 dark:border-slate-800 pt-6">
+            <div class="size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">MK
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-sm">Marcus K.</h4>
+              <p class="text-xs text-slate-500">CTO, DataStream Inc.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="py-24 border-t border-slate-200 dark:border-slate-800" id="contact">
+      <div class="max-w-3xl mx-auto text-center flex flex-col gap-12">
+        <div class="flex flex-col gap-4">
+          <h2 class="text-4xl font-black">Get In Touch</h2>
+          <p class="text-slate-500 dark:text-slate-400">Have a project in mind, need a consultant, or looking for a
+            professional instructor? I'm always open to new opportunities.</p>
+        </div>
+        <form class="flex flex-col gap-6 text-left">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex flex-col gap-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-500">Full Name</label>
+              <input
+                class="bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 rounded-lg p-4 focus:ring-primary focus:border-primary text-sm"
+                placeholder="John Doe" type="text" />
+            </div>
+            <div class="flex flex-col gap-2">
+              <label class="text-xs font-bold uppercase tracking-wider text-slate-500">Email Address</label>
+              <input
+                class="bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 rounded-lg p-4 focus:ring-primary focus:border-primary text-sm"
+                placeholder="john@example.com" type="email" />
+            </div>
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="text-xs font-bold uppercase tracking-wider text-slate-500">Message</label>
+            <textarea
+              class="bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 rounded-lg p-4 focus:ring-primary focus:border-primary text-sm"
+              placeholder="Tell me about your project or training needs..." rows="5"></textarea>
+          </div>
+          <button
+            class="w-full md:w-max px-12 h-14 bg-primary text-white font-bold rounded-lg hover:shadow-lg transition-all self-center md:self-start">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-white dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800 py-12">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+      <div class="flex items-center gap-3">
+        <div class="size-6 bg-primary rounded flex items-center justify-center text-white">
+          <span class="material-symbols-outlined text-xs">terminal</span>
+        </div>
+        <span class="font-bold text-sm">Pham Anh Tuan</span>
+      </div>
+      <p class="text-slate-500 text-xs font-medium">© 2024 Pham Anh Tuan. All rights reserved. Developer &amp;
+        Instructor.</p>
+      <div class="flex items-center gap-6">
+        <a class="text-slate-400 hover:text-primary transition-colors" href="#">
+          <svg class="size-5" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.042-1.416-4.042-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z">
+            </path>
+          </svg>
+        </a>
+        <a class="text-slate-400 hover:text-primary transition-colors" href="#">
+          <svg class="size-5" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+            </path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
